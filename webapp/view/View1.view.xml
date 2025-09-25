@@ -1,0 +1,16 @@
+<mvc:View controllerName="project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <Panel id="mainPanel" headerText="Middle center">
+		<FlexBox id="flexbox"
+			height="100px"
+			alignItems="Center"
+			justifyContent="Center">
+			<Button id="btn1" text="1" type="Emphasized" class="sapUiSmallMarginEnd" />
+			<Button id="btn2" text="2" type="Reject" class="sapUiSmallMarginEnd" />
+			<Button id="btn3" text="3" type="Accept" />
+		</FlexBox>
+	</Panel>
+    </Page>
+</mvc:View>
